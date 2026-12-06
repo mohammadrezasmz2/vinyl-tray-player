@@ -1,4 +1,4 @@
-# Vinyl
+# Vinyl — Windows Tray Music Player
 
 A turntable-style tray music player for Windows, built with Electron.
 
@@ -121,3 +121,12 @@ are excluded from Git.
 Full production dependency notices are in [THIRD_PARTY_NOTICES.txt](THIRD_PARTY_NOTICES.txt).
 The distribution also retains Electron's LICENSE.electron.txt and LICENSES.chromium.html.
 See [license provenance](licenses/README.md).
+
+## Related projects
+
+If this project is useful to you, consider starring it on GitHub, sharing it with someone who would benefit, or sending constructive feedback via [Issues](https://github.com/mohammadrezasmz2/vinyl-tray-player/issues).
+
+- [Wintermas](https://github.com/mohammadrezasmz2/Wintermas) — Interactive seasonal desktop effects for Windows.
+- [pomodoro-hover-timer](https://github.com/mohammadrezasmz2/pomodoro-hover-timer) — Windows focus timer, notes and reminders.
+
+[Browse all projects](https://github.com/mohammadrezasmz2?tab=repositories)
