@@ -6,8 +6,9 @@ A turntable-style tray music player for Windows, built with Electron.
 
 Get the [latest release](https://github.com/mohammadrezasmz2/vinyl-tray-player/releases/latest):
 
-- **Setup-x64.exe**: installer for 64-bit Windows; choose an installation folder.
-- **Windows-x64.zip**: extract the entire archive, then run `Vinyl.exe`.
+- **[Download Windows x64 installer (v1.6.4)](https://github.com/mohammadrezasmz2/vinyl-tray-player/releases/download/v1.6.4/Vinyl-1.6.4-Setup-x64.exe)**: choose an installation folder.
+- **[Download portable Windows x64 ZIP (v1.6.4)](https://github.com/mohammadrezasmz2/vinyl-tray-player/releases/download/v1.6.4/Vinyl-1.6.4-Windows-x64.zip)**: extract the entire archive, then run `Vinyl.exe`.
+- [SHA-256 checksums](https://github.com/mohammadrezasmz2/vinyl-tray-player/releases/download/v1.6.4/SHA256SUMS.txt) · [Release notes](https://github.com/mohammadrezasmz2/vinyl-tray-player/releases/tag/v1.6.4).
 
 Vinyl opens from its system-tray icon. The release includes source, SHA-256
 checksums, and the Windows package test results. These community builds are
