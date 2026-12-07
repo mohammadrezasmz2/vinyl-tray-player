@@ -127,7 +127,7 @@ See [license provenance](licenses/README.md).
 
 If this project is useful to you, consider starring it on GitHub, sharing it with someone who would benefit, or sending constructive feedback via [Issues](https://github.com/mohammadrezasmz2/vinyl-tray-player/issues).
 
-- [Winter Desktop Effects](https://github.com/mohammadrezasmz2/Wintermas) — Interactive seasonal desktop effects for Windows.
+- [Winter Desktop Effects](https://github.com/mohammadrezasmz2/winter-desktop-effects) — Interactive seasonal desktop effects for Windows.
 - [pomodoro-hover-timer](https://github.com/mohammadrezasmz2/pomodoro-hover-timer) — Windows focus timer, notes and reminders.
 
 [Browse all projects](https://github.com/mohammadrezasmz2?tab=repositories)
